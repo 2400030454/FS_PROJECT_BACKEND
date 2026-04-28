@@ -1,0 +1,208 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "role": "admin",
+      "name": "Sarah Chen",
+      "email": "admin@mediconnect.com",
+      "passwordHash": "e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7",
+      "phone": "555-0001",
+      "joined": "Jan 15, 2024",
+      "suspended": false
+    },
+    {
+      "id": 2,
+      "role": "doctor",
+      "name": "Dr. James Wright",
+      "email": "drwright@gmail.com",
+      "passwordHash": "63bbe564aa5c0882355f6dcd6f2241b6f8d02d6f39725966ae564cd310f07850",
+      "phone": "555-0002",
+      "specialty": "Cardiology",
+      "licenseNo": "ML-001234",
+      "joined": "Dec 10, 2023",
+      "suspended": false
+    },
+    {
+      "id": 3,
+      "role": "patient",
+      "name": "Alex Rivera",
+      "email": "alex.rivera@gmail.com",
+      "passwordHash": "6dff47814e92e3a14c9f021d2d3ddd353a03e5bf3b0f49d53e80a1a3606c86d6",
+      "phone": "555-0003",
+      "dob": "1990-05-15",
+      "joined": "Feb 3, 2024",
+      "suspended": false
+    },
+    {
+      "id": 4,
+      "role": "pharmacist",
+      "name": "Maria Santos",
+      "email": "pharma@mediconnect.com",
+      "passwordHash": "fb0a23e67dba46406d078fb44d6fe4c0cd53eb3aecf3d113f65cb6ed3631a6f4",
+      "phone": "555-0004",
+      "pharmacy": "MediPharm",
+      "licenseNo": "PH-005678",
+      "joined": "Nov 5, 2023",
+      "suspended": false
+    },
+    {
+      "id": 5,
+      "role": "doctor",
+      "name": "Dr. Sarah Park",
+      "email": "drsarahpark@gmail.com",
+      "passwordHash": "63bbe564aa5c0882355f6dcd6f2241b6f8d02d6f39725966ae564cd310f07850",
+      "phone": "555-0005",
+      "specialty": "General Practice",
+      "licenseNo": "ML-009876",
+      "joined": "Jan 22, 2024",
+      "suspended": false
+    },
+    {
+      "id": 6,
+      "role": "patient",
+      "name": "Emma Johnson",
+      "email": "emma.johnson@gmail.com",
+      "passwordHash": "6dff47814e92e3a14c9f021d2d3ddd353a03e5bf3b0f49d53e80a1a3606c86d6",
+      "phone": "555-0006",
+      "dob": "1996-09-08",
+      "joined": "Mar 1, 2024",
+      "suspended": false
+    },
+    {
+      "id": 7,
+      "role": "patient",
+      "name": "Carlos Mendez",
+      "email": "carlos.mendez@gmail.com",
+      "passwordHash": "6dff47814e92e3a14c9f021d2d3ddd353a03e5bf3b0f49d53e80a1a3606c86d6",
+      "phone": "555-0007",
+      "dob": "1972-11-12",
+      "joined": "Mar 7, 2024",
+      "suspended": false
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patientId": 3,
+      "patient": "Alex Rivera",
+      "doctorId": 2,
+      "doctor": "Dr. James Wright",
+      "date": "2026-05-10",
+      "time": "10:00 AM",
+      "status": "confirmed",
+      "type": "Cardiology Checkup"
+    },
+    {
+      "id": 2,
+      "patientId": 6,
+      "patient": "Emma Johnson",
+      "doctorId": 2,
+      "doctor": "Dr. James Wright",
+      "date": "2026-05-11",
+      "time": "2:00 PM",
+      "status": "pending",
+      "type": "Follow-up"
+    },
+    {
+      "id": 3,
+      "patientId": 7,
+      "patient": "Carlos Mendez",
+      "doctorId": 5,
+      "doctor": "Dr. Sarah Park",
+      "date": "2026-05-12",
+      "time": "11:00 AM",
+      "status": "completed",
+      "type": "General Consultation"
+    },
+    {
+      "id": 4,
+      "patientId": 3,
+      "patient": "Alex Rivera",
+      "doctorId": 5,
+      "doctor": "Dr. Sarah Park",
+      "date": "2026-05-14",
+      "time": "3:00 PM",
+      "status": "pending",
+      "type": "Lab Review"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": 1,
+      "patientId": 3,
+      "patient": "Alex Rivera",
+      "doctorId": 2,
+      "doctor": "Dr. James Wright",
+      "date": "2026-05-05",
+      "status": "active",
+      "medications": [
+        "Lisinopril 10mg",
+        "Aspirin 81mg"
+      ],
+      "diagnosis": "Hypertension"
+    },
+    {
+      "id": 2,
+      "patientId": 6,
+      "patient": "Emma Johnson",
+      "doctorId": 5,
+      "doctor": "Dr. Sarah Park",
+      "date": "2026-05-01",
+      "status": "dispensed",
+      "medications": [
+        "Amoxicillin 500mg"
+      ],
+      "diagnosis": "Bacterial Infection"
+    },
+    {
+      "id": 3,
+      "patientId": 7,
+      "patient": "Carlos Mendez",
+      "doctorId": 2,
+      "doctor": "Dr. James Wright",
+      "date": "2026-04-28",
+      "status": "pending",
+      "medications": [
+        "Metformin 500mg",
+        "Vitamin D3"
+      ],
+      "diagnosis": "Type 2 Diabetes"
+    }
+  ],
+  "labs": [
+    {
+      "id": 1,
+      "patientId": 3,
+      "test": "Complete Blood Count",
+      "date": "2026-05-01",
+      "result": "Normal"
+    },
+    {
+      "id": 2,
+      "patientId": 3,
+      "test": "Lipid Panel",
+      "date": "2026-05-01",
+      "result": "High LDL"
+    },
+    {
+      "id": 3,
+      "patientId": 3,
+      "test": "HbA1c",
+      "date": "2026-04-20",
+      "result": "5.4% - Normal"
+    }
+  ],
+  "sessions": [
+    {
+      "userId": 2,
+      "tokenHash": "79ca3f3ee4c74e50a7d1fc7a05bc0de23e19ef511125357ff4832485c68f1190",
+      "expiresAt": 1777399866255
+    }
+  ],
+  "nextIds": {
+    "users": 8,
+    "appointments": 5,
+    "prescriptions": 4,
+    "labs": 4
+  }
+}
